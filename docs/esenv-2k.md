@@ -1,0 +1,43 @@
+# ESEnv-2k
+
+Built with the EmbodiedSmith environment generation pipeline, **ESEnv-2k** is a collection of **2,000 simulation environments** for training and evaluating general-purpose embodied agents. It spans homes, offices, classrooms, commercial spaces, warehouses, and industrial workplaces, including environments for deformable-object manipulation and fluid interaction.
+
+The collection supports fixed-base single-arm robots, dual-arm robots, and mobile manipulators across skills such as pick-and-place, object organization, tool use, deformable-object manipulation, and liquid handling. Variation in scenes, assets, layouts, robot configurations, and physical interactions supports large-scale post-training and evaluation on unseen scenes, object combinations, and task conditions.
+
+<p align="center">
+  <a href="https://github.com/EmbodiedSmith/embodiedsmith-project/releases/tag/demos-v1"><img alt="Watch scene demos" src="https://img.shields.io/badge/Watch-Scene%20Demos-334155?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="#scene-walkthroughs"><img src="https://raw.githubusercontent.com/EmbodiedSmith/embodiedsmith-project/media/scene-walkthroughs.jpg" width="900" alt="Isaac Sim previews of a home, retail store, café, restaurant, office and library, and kitchen"></a>
+</p>
+
+## Data Access
+
+The current Hugging Face release contains **210 USDZ scene variants**. Evaluation task YAML files and related configuration are available for **110 variants**, which were reloaded and checked under gravity in Isaac Sim 6.0.1. The dataset requires access from the ES-Lab organization.
+
+[Browse the dataset](https://huggingface.co/datasets/ES-Lab/ESEnv-2k/tree/main)
+
+## Release Roadmap
+
+**210 / 2,000 environments released (10.5%)**
+
+<img src="https://raw.githubusercontent.com/EmbodiedSmith/embodiedsmith-project/media/release-progress-210-of-2000.png" width="560" height="11" alt="Release progress: 210 of 2,000 environments (10.5%)">
+
+- [x] **Initial release.** Make 210 USDZ scene variants available on Hugging Face.
+- [ ] **Full release.** Make all 2,000 environments available.
+
+## Scene Walkthroughs
+
+| Environment | Route | Video |
+| --- | --- | --- |
+| Home | Living room to study | [MP4 · 15 s](https://github.com/EmbodiedSmith/embodiedsmith-project/releases/download/demos-v1/home_living_to_study.mp4) |
+| Retail | Sales floor to packing area | [MP4 · 19 s](https://github.com/EmbodiedSmith/embodiedsmith-project/releases/download/demos-v1/retail_sales_to_packing.mp4) |
+| Café | Bar to seating area | [MP4 · 15 s](https://github.com/EmbodiedSmith/embodiedsmith-project/releases/download/demos-v1/cafe_bar_to_seating.mp4) |
+| Restaurant | Dining area to kitchen | [MP4 · 17 s](https://github.com/EmbodiedSmith/embodiedsmith-project/releases/download/demos-v1/restaurant_dining_to_kitchen.mp4) |
+| Office and library | Reading area to archive | [MP4 · 17 s](https://github.com/EmbodiedSmith/embodiedsmith-project/releases/download/demos-v1/office_reading_to_archive.mp4) |
+| Kitchen | Preparation counter to sink | [MP4 · 14 s](https://github.com/EmbodiedSmith/embodiedsmith-project/releases/download/demos-v1/kitchen_counter_and_sink.mp4) |
+
+## Usage
+
+Open a USDZ file in Isaac Sim 6.0.1. For evaluation, select the matching task YAML and use the accompanying evaluation runtime.
