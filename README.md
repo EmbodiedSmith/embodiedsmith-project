@@ -1,7 +1,11 @@
 <h1 align="center">EmbodiedSmith</h1>
 
 <p align="center">
-  Yikai Qin, Yifei Deng, Mingjian Liang, Wenxuan Song, Zepeng Lin, Zhiyi Jiang, Jiajun Fu, Qiao Sun, Huashuo Lei, Xicheng Gong, Jiayi Chen, Han Zhao, Shuanghao Bai, Pengxiang Ding, Pengwei Wang, and Haoang Li
+  Yikai Qin<sup>∗</sup>, Yifei Deng<sup>∗</sup>, Mingjian Liang<sup>∗</sup>, Wenxuan Song<sup>†,∗</sup>, Zepeng Lin<sup>∗</sup>, Zhiyi Jiang<sup>∗</sup>, Jiajun Fu, Qiao Sun, Huashuo Lei, Xicheng Gong, Jiayi Chen, Han Zhao, Shuanghao Bai, Pengxiang Ding, Pengwei Wang, and Haoang Li<sup>‡</sup>
+</p>
+
+<p align="center">
+  <sup>∗</sup> Equal Contribution · <sup>†</sup> Project Lead · <sup>‡</sup> Corresponding Author
 </p>
 
 <p align="center">
