@@ -28,7 +28,7 @@ EmbodiedSmith then plans and runs the task in simulation. In one evaluated task,
 
 ## Code
 
-The public release of the EmbodiedSmith environment generation pipeline is planned. This repository will be the entry point for the code, documentation, and examples.
+- [ ] Release the EmbodiedSmith environment generation code, documentation, and examples. **Release soon.**
 
 ## Projects
 
