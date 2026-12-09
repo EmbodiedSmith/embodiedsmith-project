@@ -23,6 +23,15 @@ The current Hugging Face release contains **210 USDZ scene variants**. Evaluatio
 
 [Browse the dataset](https://huggingface.co/datasets/ES-Lab/ESEnv-2k/tree/main)
 
+## Release Roadmap
+
+**210 / 2,000 environments released (10.5%)**
+
+<img src="https://raw.githubusercontent.com/EmbodiedSmith/ESEnv-2k/media/release-progress-210-of-2000.png" width="560" height="11" alt="Release progress: 210 of 2,000 environments (10.5%)">
+
+- [x] **Initial release.** Make 210 USDZ scene variants available on Hugging Face.
+- [ ] **Full release.** Make all 2,000 environments available.
+
 ## Scene Walkthroughs
 
 | Environment | Route | Video |
