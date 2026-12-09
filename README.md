@@ -21,7 +21,7 @@ The collection supports fixed-base single-arm robots, dual-arm robots, and mobil
 
 The current Hugging Face release contains **210 USDZ scene variants**. Evaluation task YAML files and related configuration are available for **110 variants**, which were reloaded and checked under gravity in Isaac Sim 6.0.1. The dataset requires access from the ES-Lab organization.
 
-[Browse the dataset](https://huggingface.co/datasets/ES-Lab/ESEnv-2k/tree/main) · [Evaluation configurations](https://huggingface.co/datasets/ES-Lab/ESEnv-2k/tree/main/scene_usdz_variants/tasks) · [Validation reports](https://huggingface.co/datasets/ES-Lab/ESEnv-2k/tree/main/scene_usdz_variants/reports/isaac)
+[Browse the dataset](https://huggingface.co/datasets/ES-Lab/ESEnv-2k/tree/main)
 
 ## Scene Walkthroughs
 
