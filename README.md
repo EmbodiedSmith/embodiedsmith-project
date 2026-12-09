@@ -1,6 +1,15 @@
-# ESEnv-2k
+<h1 align="center">ESEnv-2k</h1>
 
-[Hugging Face Dataset](https://huggingface.co/datasets/ES-Lab/ESEnv-2k) · [Scene Walkthroughs](https://github.com/EmbodiedSmith/ESEnv-2k/releases/tag/demos-v1)
+<p align="center"><strong>2,000 simulation environments for embodied robotics</strong></p>
+
+<p align="center">
+  <a href="https://huggingface.co/datasets/ES-Lab/ESEnv-2k"><img alt="Hugging Face Dataset" src="https://img.shields.io/badge/Hugging%20Face-Dataset-2563EB?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white"></a>
+  <a href="https://github.com/EmbodiedSmith/ESEnv-2k/releases/tag/demos-v1"><img alt="Watch scene demos" src="https://img.shields.io/badge/Watch-Scene%20Demos-334155?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="#scene-walkthroughs"><img src="https://raw.githubusercontent.com/EmbodiedSmith/ESEnv-2k/media/scene-walkthroughs.jpg" width="900" alt="Isaac Sim previews of a home, retail store, café, restaurant, office and library, and kitchen"></a>
+</p>
 
 ## About
 
