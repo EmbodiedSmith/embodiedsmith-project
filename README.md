@@ -28,7 +28,7 @@ EmbodiedSmith then plans and runs the task in simulation. In one evaluated task,
 
 ## Code
 
-- [ ] Release the EmbodiedSmith environment generation code, documentation, and examples. **Release soon.**
+- [ ] Release the EmbodiedSmith data generation code, documentation, and examples. **Release soon.**
 
 ## Datasets and Benchmark
 
