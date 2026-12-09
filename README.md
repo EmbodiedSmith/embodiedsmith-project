@@ -35,4 +35,3 @@ EmbodiedSmith then plans and runs the task in simulation. In one evaluated task,
 | Project | Description | Links |
 | --- | --- | --- |
 | ESEnv-2k | 2,000 simulation environments for training and evaluation | [Project overview](docs/esenv-2k.md) |
-| RoboMemArena v2 | Embodied memory benchmark datasets and task configurations | [Project overview](docs/robomemarena-v2.md) |
