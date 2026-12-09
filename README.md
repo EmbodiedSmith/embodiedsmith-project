@@ -16,7 +16,9 @@
   <img alt="License: To be announced" src="https://img.shields.io/badge/License-To_be_announced-356C82">
 </p>
 
-EmbodiedSmith is a simulation framework for generating training and evaluation data for embodied agents. It jointly refines assets, scenes, and tasks using feedback from robot execution, supporting diverse robot configurations and interactions with deformable objects and fluids.
+## News
+
+- 🚀 **December 9, 2026:** The initial [ESEnv-2k release](https://huggingface.co/datasets/ES-Lab/ESEnv-2k) is available on Hugging Face with **210 USDZ scene variants**.
 
 ## Code
 
