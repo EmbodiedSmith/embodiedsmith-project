@@ -20,6 +20,12 @@
 
 - 🚀 **December 9, 2026:** The initial [ESEnv-2k release](https://huggingface.co/datasets/ES-Lab/ESEnv-2k) is available on Hugging Face with **210 USDZ scene variants**.
 
+## About
+
+EmbodiedSmith takes a task description and a robot configuration and builds a simulation scene around what the robot needs to do. It lays out work areas, retrieves or generates objects, and checks whether the robot can reach them. Scenes can include articulated furniture, deformable objects, and fluids.
+
+EmbodiedSmith then plans and runs the task in simulation. In one evaluated task, a mobile robot opens a drawer, puts a notebook inside, closes the drawer, then moves to a tray and sets down a book. If a run fails, the system uses simulator feedback to revise the scene or the robot’s plan and try again. The success criteria stay the same across retries, and trajectories that pass the checks are saved as training demonstrations.
+
 ## Code
 
 The public release of the EmbodiedSmith environment generation pipeline is planned. This repository will be the entry point for the code, documentation, and examples.
