@@ -5,17 +5,11 @@
 </p>
 
 <p align="center">
-  <img alt="Project Page" src="https://img.shields.io/badge/Project%20Page-64748B?style=flat-square&amp;logo=githubpages&amp;logoColor=white">
-  <a href="https://arxiv.org/abs/2610.07969v1"><img alt="arXiv: 2610.07969v1" src="https://img.shields.io/badge/arXiv-2610.07969v1-B31B1B?style=flat-square&amp;logo=arxiv&amp;logoColor=white"></a>
-  <a href="https://github.com/EmbodiedSmith/embodiedsmith-project"><img alt="GitHub: EmbodiedSmith" src="https://img.shields.io/badge/GitHub-EmbodiedSmith-181717?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-  <a href="https://huggingface.co/datasets/ES-Lab/ESEnv-2k"><img alt="Hugging Face: ES-Env 2k" src="https://img.shields.io/badge/Hugging%20Face-ES--Env%202k-2563EB?style=flat-square&amp;logo=huggingface&amp;logoColor=white"></a>
-  <img alt="License: To be announced" src="https://img.shields.io/badge/License-To%20be%20announced-64748B?style=flat-square">
-</p>
-
-<p align="center">
-  <a href="#code">Code</a> ·
-  <a href="#projects">Projects</a> ·
-  <a href="#esenv-2k">ESEnv-2k</a>
+  <img alt="Project Page" src="https://img.shields.io/badge/Project_Page-EmbodiedSmith-276749?logo=githubpages&amp;logoColor=white">
+  <a href="https://arxiv.org/abs/2610.07969v1"><img alt="arXiv: 2610.07969v1" src="https://img.shields.io/badge/arXiv-2610.07969v1-B31B1B?logo=arxiv&amp;logoColor=white"></a>
+  <a href="https://github.com/EmbodiedSmith/embodiedsmith-project"><img alt="GitHub: EmbodiedSmith" src="https://img.shields.io/badge/GitHub-EmbodiedSmith-181717?logo=github&amp;logoColor=white"></a>
+  <a href="https://huggingface.co/datasets/ES-Lab/ESEnv-2k"><img alt="Hugging Face: ES-Env 2k" src="https://img.shields.io/badge/Hugging_Face-ES--Env_2k-FFD21E?logo=huggingface&amp;logoColor=white"></a>
+  <img alt="License: To be announced" src="https://img.shields.io/badge/License-To_be_announced-356C82">
 </p>
 
 EmbodiedSmith is a simulation framework for generating training and evaluation data for embodied agents. It jointly refines assets, scenes, and tasks using feedback from robot execution, supporting diverse robot configurations and interactions with deformable objects and fluids.
