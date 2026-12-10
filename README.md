@@ -10,7 +10,7 @@
 
 ## News
 
-- 🚀 **December 9, 2026:** The initial [ESEnv-2k release](https://huggingface.co/datasets/ES-Lab/ESEnv-2k) is available on Hugging Face with **210 USDZ scene variants**.
+- 🚀 **December 9, 2026:** The initial [ESEnv-2k release](https://huggingface.co/datasets/ES-Lab/ESEnv-2k) is available on Hugging Face and currently contains **200 USDZ variants across 20 environments**.
 
 ## Todo List
 
@@ -22,7 +22,7 @@
 
 | Project | Description | Links |
 | --- | --- | --- |
-| ESEnv-2k | 2,000 simulation environments for training and evaluation | [Project overview](docs/esenv-2k.md) |
+| ESEnv-2k | Simulation scenes for training and evaluation, with 200 released variants across 20 environments | [Project overview](docs/esenv-2k.md) |
 
 ## Citation
 
