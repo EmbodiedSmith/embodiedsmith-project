@@ -16,7 +16,7 @@
 
 - [ ] Release the EmbodiedSmith data generation code, documentation, and examples. **Release soon.**
 - [ ] Release completed 2k scenes in ESEnv-2k. **12.25**
-- [ ] Release the first batch - 200 scenes in ESEnv-2k. **12.10**
+- [✅] Release the first batch - 200 scenes in ESEnv-2k. **12.9**
 
 ## Datasets and Benchmark
 
