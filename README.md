@@ -12,9 +12,11 @@
 
 - 🚀 **December 9, 2026:** The initial [ESEnv-2k release](https://huggingface.co/datasets/ES-Lab/ESEnv-2k) is available on Hugging Face with **210 USDZ scene variants**.
 
-## Code
+## Todo List
 
 - [ ] Release the EmbodiedSmith data generation code, documentation, and examples. **Release soon.**
+- [ ] Release completed 2k scenes in ESEnv-2k. **12.25**
+- [ ] Release the first batch - 200 scenes in ESEnv-2k. **12.10**
 
 ## Datasets and Benchmark
 
@@ -35,5 +37,3 @@
       url={https://arxiv.org/abs/2610.07969},
 }
 ```
-
-[Find the paper on Google Scholar](https://scholar.google.com/scholar?q=%22EmbodiedSmith%3A+Scaling+Embodied+Data+through+Recursive+Self-Improvement+Flywheel+in+Simulation%22)
