@@ -15,14 +15,14 @@
 ## Todo List
 
 - [ ] Release the EmbodiedSmith data generation code, documentation, and examples. **Release soon.**
-- [ ] Release completed 2k scenes in ESEnv-2k. **12.25**
-- [x] Release the first batch - 200 scenes in ESEnv-2k. **12.9**
+- [ ] Release completed 2k environments in ESEnv-2k. **12.25**
+- [x] Release the first batch - 200 environments in ESEnv-2k. **12.9**
 
 ## Datasets and Benchmark
 
 | Project | Description | Links |
 | --- | --- | --- |
-| ESEnv-2k | Simulation scenes for training and evaluation, with 200 released variants across 20 environments | [Project overview](docs/esenv-2k.md) |
+| ESEnv-2k | Simulation environments for training and evaluation, with 200 released variants across 20 environments types | [Project overview](docs/esenv-2k.md) |
 
 ## Citation
 
