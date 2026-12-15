@@ -16,7 +16,7 @@ The collection supports fixed-base single-arm robots, dual-arm robots, and mobil
 
 The variants are available as standalone USDZ packages and were checked for gravity stability in Isaac Sim 6.0.1. The dataset requires access from the ES-Lab organization.
 
-[Browse the dataset](https://huggingface.co/datasets/ES-Lab/ESEnv-2k/tree/main)
+[Project Page](https://embodiedsmith.github.io/esenv-2k/) · [Browse the dataset](https://huggingface.co/datasets/ES-Lab/ESEnv-2k/tree/main)
 
 ## Release Roadmap
 
@@ -24,8 +24,8 @@ The variants are available as standalone USDZ packages and were checked for grav
 
 <img src="https://raw.githubusercontent.com/EmbodiedSmith/embodiedsmith-project/media/release-progress-200-of-2000.png" width="560" height="11" alt="Release progress: 200 of 2,000 scene variants (10%)">
 
-- [x] **Initial release.** Make 200 USDZ variants across 20 environments available on Hugging Face.
-- [ ] **Full release.** Make all 2,000 scene variants available.
+- [x] **Initial release.** Make 200 USDZ variants across 20 environments available on Hugging Face. **December 15, 2026**
+- [ ] **Full release.** Make all 2,000 scene variants available. **January 19, 2027**
 
 ## Scene Walkthroughs
 
